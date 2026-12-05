@@ -19,7 +19,7 @@
     "pytest": "uv run python -m pytest tests --cov"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@hono/node-server": "^2.1.11",
     "@types/aws-lambda": "^8.10.164",
     "@types/node": "^26.6.11",
@@ -35,15 +35,15 @@
   "dependencies": {
     "@aws-lambda-powertools/logger": "^2.37.0",
     "@aws-lambda-powertools/tracer": "^2.37.0",
-    "@aws-sdk/client-bedrock-agentcore": "^3.1181.0",
+    "@aws-sdk/client-bedrock-agentcore": "^3.1185.0",
     "@dotenvx/dotenvx": "^2.38.2",
     "@hono/standard-validator": "^0.4.1",
-    "@hono/swagger-ui": "^0.6.2",
-    "@hono/zod-openapi": "^1.6.3",
+    "@hono/swagger-ui": "^0.6.3",
+    "@hono/zod-openapi": "^1.6.4",
     "@middy/core": "^7.9.2",
     "aws-cdk-lib": "^2.278.0",
     "aws-lambda": "^1.0.7",
-    "cdk-ecr-deployment": "^4.3.0",
+    "cdk-ecr-deployment": "^4.3.2",
     "constructs": "^10.8.1",
     "dynamoose": "^4.2.0",
     "hono": "^4.13.23",
@@ -51,5 +51,5 @@
     "rss-parser": "^3.13.0",
     "zod": "^4.6.7"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }
