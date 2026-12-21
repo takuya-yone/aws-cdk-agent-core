@@ -5,19 +5,19 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "aws-lambda-powertools>=3.41.0",
+    "aws-lambda-powertools>=3.42.1",
     "aws-opentelemetry-distro>=0.24.0",
     "bedrock-agentcore>=1.30.0",
-    "boto3>=1.44.19",
-    "fastapi>=0.165.2",
-    "mcp-proxy-for-aws>=2.0.0",
+    "boto3>=1.45.5",
+    "fastapi>=0.168.3",
+    "mcp-proxy-for-aws>=2.0.1",
     "nanoid>=2.0.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
     "pynamodb>=6.1.0",
-    "sse-starlette>=3.7.1",
-    "strands-agents>=1.69.0",
+    "sse-starlette>=4.0.1",
+    "strands-agents>=1.70.0",
     "strands-agents-tools>=0.9.0",
-    "uvicorn>=0.55.0",
-    "yfinance>=1.8.0",
+    "uvicorn>=0.58.0",
+    "yfinance>=1.9.0",
 ]
