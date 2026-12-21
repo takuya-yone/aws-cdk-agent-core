@@ -1,5 +1,5 @@
+import { handle, streamHandle } from "@hono/aws-lambda"
 import type { Handler } from "aws-lambda"
-import { handle, streamHandle } from "hono/aws-lambda"
 import { app } from "./app"
 
 /**

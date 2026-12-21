@@ -1,8 +1,7 @@
+import type { ApiGatewayRequestContext } from "@hono/aws-lambda"
 import type { RouteHandler } from "@hono/zod-openapi"
-
 import { createRoute, OpenAPIHono, z } from "@hono/zod-openapi"
 import type { APIGatewayProxyEvent } from "aws-lambda"
-import type { ApiGatewayRequestContext } from "hono/aws-lambda"
 
 type Bindings = {
   event: APIGatewayProxyEvent
