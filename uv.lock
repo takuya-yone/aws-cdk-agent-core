@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 resolution-markers = [
     "python_full_version >= '3.15' and platform_python_implementation != 'PyPy'",
@@ -240,15 +240,15 @@ dev = [
 
 [[package]]
 name = "aws-lambda-powertools"
-version = "3.42.1"
+version = "3.42.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jmespath" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/1e/3d/a8f48477d7a5cda6249fc407c732acd5b28efe1b5bb3578f902f6f293cbf/aws_lambda_powertools-3.42.1.tar.gz", hash = "sha256:b277b47738af3da87de44de67c6ad63061f123b2d1235bf93a1afa6ac530337a", size = 850892, upload-time = "2026-12-16T13:41:07.765Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/48/9a/5cd3a0c28f88c6dea8599f827911a6cdd60bae1b9d56a2562cd2b99be7cf/aws_lambda_powertools-3.42.2.tar.gz", hash = "sha256:2594d79e9dfc343cf993b1ae65f60bc5491790d4121a20a9bc0cba9e036cb22c", size = 854542, upload-time = "2026-12-23T09:25:45.272Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/20/c0/7fa2adbd7cfda11cb2f53b3492f38c240291f165fba2772e5a27b7f9f385/aws_lambda_powertools-3.42.1-py3-none-any.whl", hash = "sha256:a6c625329d8e3cc01b83b2971e04c043ccbe5db8b687917283836229cc313c12", size = 1028858, upload-time = "2026-12-16T13:41:05.982Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/37/6cc199f7d7a3de6e768ac867b47b999632160434b964c7cb646ad6a7de08/aws_lambda_powertools-3.42.2-py3-none-any.whl", hash = "sha256:11cca1f954ca502fea57aaeaed6121139daa95207529693b2f9a42c04fba4a01", size = 1032780, upload-time = "2026-12-23T09:25:43.063Z" },
 ]
 
 [[package]]
@@ -420,7 +420,7 @@ name = "cffi"
 version = "2.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", marker = "implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'" },
+    { name = "pycparser", marker = "implementation_name != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
 wheels = [
@@ -758,7 +758,7 @@ wheels = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.3"
+version = "0.168.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -769,9 +769,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/90/26e35edac22d795c259f9c54dc97c28a08b53ec03c35225bfc5426974341/fastapi-0.168.3.tar.gz", hash = "sha256:cf94ae7ed632d1aefcd67c57367eef87550e553be913298775648f731fcc6c02", size = 569014, upload-time = "2026-12-17T21:44:07.009Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/22/6c/d99381b3fdd5762e1bde4242d4a1e104be4c5914f0f1d2acd841febc50ab/fastapi-0.168.4.tar.gz", hash = "sha256:20f79c987662b83fffef28c71b4893335f5019638e05ab99d9da7c836bed107a", size = 569264, upload-time = "2026-12-21T14:34:56.817Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5e/96/f77bb3a0a3fdaa6877bbe4cebf2b9792e495a267c3ded1483fe73f296b58/fastapi-0.168.3-py3-none-any.whl", hash = "sha256:8e53f25ff06f116f30b2478938bce798b8456b2c0ae0d3ef91939ae423226fcb", size = 165471, upload-time = "2026-12-17T21:44:05.508Z" },
+    { url = "https://files.pythonhosted.org/packages/39/36/29dcafbb49f78f9aa9b421c2f3594de4490cff8e69edeb464cdf4ce4b2ae/fastapi-0.168.4-py3-none-any.whl", hash = "sha256:93a769d406576581ac037d6f4b6a16f065b6a010f4749175a11a20506cafaf66", size = 165487, upload-time = "2026-12-21T14:34:55.367Z" },
 ]
 
 [[package]]
